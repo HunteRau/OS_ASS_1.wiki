@@ -14,6 +14,6 @@
 
 **Aaron**
 
--Create the Aircraft class **DONE**
+-Create the Aircraft class **DONE!**
 
 -Create the framework of the process queue
